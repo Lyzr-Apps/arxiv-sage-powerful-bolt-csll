@@ -1,0 +1,50 @@
+{
+  "agent_name": "Research Assistant Agent",
+  "agent_id": "699805665c2b072508969117",
+  "description": "Conversational AI agent that helps users discover, explore, and understand scientific papers from ArXiv. Searches papers by topic/keyword/category, retrieves detailed metadata (authors, abstract, dates, categories), and generates plain-language summaries and explanations of complex research. Maintains conversation context for follow-up questions.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "papers": [
+      {
+        "title": "string",
+        "authors": "string",
+        "abstract": "string",
+        "arxiv_id": "string",
+        "published_date": "string",
+        "categories": "string",
+        "url": "string"
+      }
+    ],
+    "categories": [
+      {
+        "id": "string",
+        "name": "string"
+      }
+    ],
+    "query_type": "string"
+  },
+  "example_response": {
+    "message": "The main conversational response text with paper information, summaries, or explanations",
+    "papers": [
+      {
+        "title": "Paper title",
+        "authors": "Comma-separated list of authors",
+        "abstract": "Paper abstract or summary",
+        "arxiv_id": "ArXiv paper ID",
+        "published_date": "Publication date",
+        "categories": "Comma-separated ArXiv categories",
+        "url": "URL to the paper on ArXiv"
+      }
+    ],
+    "categories": [
+      {
+        "id": "Category ID like cs.AI",
+        "name": "Full category name"
+      }
+    ],
+    "query_type": "Type of query processed: search, metadata, categories, daily_updates, summary, followup, general"
+  }
+}

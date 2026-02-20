@@ -1,0 +1,13 @@
+{
+  "agent_name": "Research Assistant Agent",
+  "agent_id": "699805665c2b072508969117",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message": "string - The main conversational response text",
+    "papers": "array - List of paper objects with title, authors, abstract, arxiv_id, published_date, categories, url",
+    "categories": "array - List of category objects with id and name",
+    "query_type": "string - Type of query: search, metadata, categories, daily_updates, summary, followup, general"
+  }
+}
